@@ -1,0 +1,37 @@
+body {
+  font-family: "Mulish", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 64.8rem;
+  margin: 0 auto;
+  padding: 1rem 0;
+}
+
+.header__logo img {
+  width: 6.66rem;
+  height: 1.375rem;
+}
+
+.header__list {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+}
+
+.header__link {
+  text-decoration: none;
+  color: #1F1534;
+  font-family: "Mulish", sans-serif;
+  font-size: 1.125rem;
+  font-weight: 400;
+  opacity: 0.5;
+}
+
+/*# sourceMappingURL=styles.css.map */
