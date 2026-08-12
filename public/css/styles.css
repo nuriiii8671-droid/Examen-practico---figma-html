@@ -34,4 +34,63 @@ body {
   opacity: 0.5;
 }
 
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 65rem;
+  margin: 0 auto;
+  padding: 2rem 0;
+}
+
+.hero__left {
+  max-width: 35rem;
+}
+
+.hero__title {
+  font-family: "Mulish", sans-serif;
+  font-size: 2.25rem;
+  color: #1A2F35;
+  margin-bottom: 1rem;
+}
+
+.hero__title--highlight {
+  color: #89C5CC;
+}
+
+.hero__description {
+  font-family: "Mulish", sans-serif;
+  font-size: 1rem;
+  color: #7D7987;
+  line-height: 1.5;
+  margin-bottom: 2rem;
+}
+
+.hero__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  height: 3.5rem;
+  padding: 0.875rem 2rem;
+  background-color: #69B99D;
+  color: #F9F9F9;
+  text-decoration: none;
+  font-family: "DM Sans", sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  border-radius: 0.25rem;
+  transition: background-color 0.3s ease;
+}
+
+.hero__button-icon {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.hero__image {
+  width: 32.5rem;
+  height: auto;
+}
+
 /*# sourceMappingURL=styles.css.map */
